@@ -1,0 +1,100 @@
+1|0|Which layer of the OSI model is responsible for routing?|Physical|Data Link|Network|Transport|C|2
+2|0|What protocol is used for reliable data transmission?|UDP|TCP|IP|ICMP|B|2
+3|0|Which port does HTTP use by default?|21|25|80|443|C|2
+4|0|What is the loopback IP address?|192.168.1.1|10.0.0.1|127.0.0.1|172.16.0.1|C|2
+5|0|DNS is used for?|File transfer|Domain name resolution|Email|Web hosting|B|2
+6|0|How many bits in an IPv4 address?|16|32|64|128|B|2
+7|0|What does FTP stand for?|File Transfer Protocol|Fast Transmission Protocol|File Transport Program|Federal Transfer Process|A|2
+8|0|Which device operates at the Data Link layer?|Router|Hub|Switch|Repeater|C|2
+9|0|What is the default port for HTTPS?|80|443|8080|8443|B|2
+10|0|SMTP is used for?|Web browsing|File transfer|Sending email|Receiving email|C|2
+11|0|Which topology connects all nodes to a central device?|Bus|Ring|Star|Mesh|C|2
+12|0|Subnet mask 255.255.255.0 equals which CIDR?|/8|/16|/24|/32|C|2
+13|0|What protocol does ping use?|TCP|UDP|ICMP|ARP|C|2
+14|0|DHCP is used to assign?|MAC addresses|IP addresses|Port numbers|Domain names|B|2
+15|0|Which is NOT a private IP?|10.0.0.1|172.16.0.1|192.168.1.1|8.8.8.8|D|2
+16|0|TCP establishes connection via?|Two-way handshake|Three-way handshake|Four-way handshake|No handshake|B|2
+17|0|What layer is IP at in the OSI model?|Data Link|Network|Transport|Application|B|2
+18|0|NAT stands for?|Network Address Translation|Network Access Terminal|Node Address Table|Network Application Tool|A|2
+19|0|Which cable type uses light for transmission?|Coaxial|Twisted pair|Fiber optic|USB|C|2
+20|0|A MAC address is how many bits?|16|32|48|64|C|2
+21|0|Which protocol is connectionless?|TCP|UDP|HTTP|FTP|B|2
+22|0|VPN stands for?|Virtual Private Network|Virtual Protocol Node|Very Powerful Network|Visual Port Number|A|2
+23|0|Which layer handles end-to-end delivery?|Network|Data Link|Transport|Session|C|2
+24|0|What is the broadcast MAC address?|00:00:00:00:00:00|FF:FF:FF:FF:FF:FF|11:22:33:44:55:66|AA:BB:CC:DD:EE:FF|B|2
+25|0|Which protocol resolves IP to MAC?|RARP|ARP|DNS|DHCP|B|2
+26|0|POP3 is used for?|Sending email|Receiving email|Web browsing|DNS resolution|B|2
+27|0|What is the function of a firewall?|Speed up network|Filter traffic|Assign IPs|Resolve domains|B|2
+28|0|802.11 refers to which technology?|Ethernet|Bluetooth|Wi-Fi|NFC|C|2
+29|0|A router forwards data based on?|MAC address|IP address|Port number|Domain name|B|2
+30|0|What is the default port for SSH?|21|22|23|25|B|2
+31|0|Telnet uses which port by default?|21|22|23|80|C|2
+32|0|Which is a Class C private address range?|10.0.0.0/8|172.16.0.0/12|192.168.0.0/16|224.0.0.0/4|C|2
+33|0|OSPF is a type of?|Distance vector protocol|Link state protocol|Path vector protocol|Hybrid protocol|B|2
+34|0|What does ARP stand for?|Address Resolution Protocol|Address Routing Protocol|Automatic Resolution Process|Advanced Router Protocol|A|2
+35|0|A VLAN is used to?|Increase speed|Segment network logically|Assign IPs|Encrypt data|B|2
+36|0|Which protocol uses port 53?|HTTP|DNS|FTP|SSH|B|2
+37|0|TLS operates at which layer?|Network|Transport|Session|Application|C|2
+38|0|What is the TTL field used for in IP?|Encryption|Time synchronization|Prevent infinite loops|Error checking|C|2
+39|0|A bridge connects?|Different networks|Same network segments|WAN links|Wireless devices|B|2
+40|0|IPv6 addresses are how many bits?|32|64|128|256|C|2
+41|0|What layer is HTTP at in the OSI model?|Transport|Session|Presentation|Application|D|2
+42|0|Which command shows network connections in Windows?|ping|ipconfig|netstat|tracert|C|2
+43|0|A subnet mask of 255.255.0.0 means which class?|Class A|Class B|Class C|Class D|B|2
+44|0|SNMP is used for?|Network management|File transfer|Email|Web browsing|A|2
+45|0|Which is NOT a routing protocol?|RIP|OSPF|BGP|TCP|D|2
+46|0|MTU stands for?|Maximum Transmission Unit|Minimum Transfer Utility|Multi Tunnel Uplink|Message Transfer Unit|A|2
+47|0|A default gateway is used to?|Resolve DNS|Reach external networks|Assign IPs|Filter packets|B|2
+48|0|UDP is commonly used for?|File transfer|Streaming video|Email|Web browsing|B|2
+49|0|Which protocol is used for time synchronization?|NTP|SNMP|SMTP|POP3|A|2
+50|0|CSMA/CD is used by which technology?|Token Ring|Ethernet|Frame Relay|ATM|B|2
+51|1|Which are transport layer protocols?|TCP|UDP|IP|ICMP|AB|2
+52|1|Which are application layer protocols?|HTTP|FTP|TCP|DNS|ABD|2
+53|1|Which are private IP addresses?|10.0.0.1|172.16.0.1|192.168.1.1|8.8.8.8|ABC|2
+54|1|Which are characteristics of TCP?|Connection-oriented|Reliable|Fast but lossy|Flow control|ABD|2
+55|1|Which devices operate at Layer 3?|Router|Switch|Layer 3 switch|Hub|AC|2
+56|1|Which are routing protocols?|RIP|OSPF|HTTP|BGP|ABD|2
+57|1|Which are types of network attacks?|DDoS|Phishing|ARP spoofing|VLAN|ABC|2
+58|1|Which OSI layers handle addressing?|Data Link|Network|Transport|Physical|ABC|2
+59|1|Which are valid IPv6 features?|Larger address space|No broadcast|Built-in IPSec|NAT required|ABC|2
+60|1|Which are characteristics of UDP?|Connectionless|No flow control|Reliable|Low overhead|ABD|2
+61|1|Which are valid network topologies?|Star|Bus|Ocean|Mesh|ABD|2
+62|1|Which are WAN technologies?|Frame Relay|ATM|Ethernet|MPLS|ABD|2
+63|1|Which protocols use TCP?|HTTP|FTP|DNS zone transfer|DHCP|ABC|2
+64|1|Which are functions of the transport layer?|Segmentation|Flow control|Routing|Error recovery|ABD|2
+65|1|Which are advantages of fiber optic cable?|High bandwidth|Immunity to EMI|Low cost|Long distance|ABD|2
+66|1|Which are true about a switch?|Learns MAC addresses|Filters frames|Routes packets|Full duplex|ABD|2
+67|1|Which are valid DNS record types?|A|MX|CNAME|XYZ|ABC|2
+68|1|Which are HTTP request methods?|GET|POST|SEND|DELETE|ABD|2
+69|1|Which are layers of the TCP/IP model?|Application|Presentation|Transport|Internet|ACD|2
+70|1|Which enhance network security?|Firewall|IDS|Hub|Encryption|ABD|2
+71|1|Which Wi-Fi standards use 5GHz?|802.11a|802.11b|802.11g|802.11ac|AD|2
+72|1|Which are true about NAT?|Saves IP addresses|Provides security|Increases speed|Maps addresses|ABD|2
+73|1|Which are used for remote access?|SSH|Telnet|FTP|RDP|ABD|2
+74|1|Which protocols are used in VoIP?|SIP|RTP|HTTP|H.323|ABD|2
+75|1|Which are characteristics of IPv6?|128-bit addresses|Hexadecimal notation|Backward compatible|Built-in IPsec|ABD|2
+76|1|Which network commands test connectivity?|ping|tracert|ipconfig|netstat|AB|2
+77|1|Which are email protocols?|SMTP|POP3|IMAP|SNMP|ABC|2
+78|1|Which are true about subnetting?|Divides network|Increases broadcast domain|Saves IPs|Improves security|ACD|2
+79|1|Which are characteristics of MPLS?|Label switching|QoS support|Layer 2 only|Traffic engineering|ABD|2
+80|1|Which are cable types used in networking?|Coaxial|Twisted pair|Fiber optic|USB-C only|ABC|2
+81|2|TCP is connection-oriented.|T|2
+82|2|UDP provides guaranteed delivery.|F|2
+83|2|A switch operates at the network layer.|F|2
+84|2|HTTP uses port 80 by default.|T|2
+85|2|IPv4 has a 64-bit address space.|F|2
+86|2|DNS can use both TCP and UDP.|T|2
+87|2|ARP is used to resolve IP addresses to MAC addresses.|T|2
+88|2|A hub creates separate collision domains.|F|2
+89|2|SSL/TLS operates above the transport layer.|T|2
+90|2|Routers forward packets based on MAC addresses.|F|2
+91|2|FTP uses two separate ports for control and data.|T|2
+92|2|A VLAN can span multiple switches.|T|2
+93|2|ICMP is used for error reporting and diagnostics.|T|2
+94|2|A firewall always increases network latency.|F|2
+95|2|Peer-to-peer networks require a dedicated server.|F|2
+96|2|DHCP can assign IP addresses dynamically.|T|2
+97|2|NAT modifies source or destination IP addresses in packets.|T|2
+98|2|A MAC address can be used to route between networks.|F|2
+99|2|QoS can prioritize certain types of network traffic.|T|2
+100|2|A proxy server acts as an intermediary between client and server.|T|2
